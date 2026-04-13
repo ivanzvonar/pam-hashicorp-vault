@@ -1,0 +1,16 @@
+# Vault data directory (contains encrypted secrets — never commit)
+vault/
+*.hcl.bak
+
+# Vault tokens and keys (never commit these)
+*.token
+unseal_keys.txt
+root_token.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
